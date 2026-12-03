@@ -1,0 +1,12 @@
+.git
+.env
+data/
+artifacts/
+docs/
+tests/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+*.db
