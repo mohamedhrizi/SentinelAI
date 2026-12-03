@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Data and generated artifacts (reproducible, not committed)
+data/
+artifacts/*
+!artifacts/.gitkeep
+*.db
+*.sqlite3
+
+# Machine-specific CA certs for Docker builds (see docker/README.md)
+docker/certs/*.crt
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
