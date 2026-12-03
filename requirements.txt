@@ -1,0 +1,40 @@
+# Python 3.11. Install PyTorch (CPU build) first:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+
+# Detector
+numpy==2.4.6
+# pandas 3.x wheels are blocked by Windows Smart App Control on the dev machine; 2.3.3 is fine.
+pandas==2.3.3
+# 1.9.1's compiled _random module is blocked by Smart App Control; 1.7.2 loads.
+scikit-learn==1.7.2
+matplotlib==3.11.2
+joblib==1.6.0
+
+# RAG + workflow (re-verify against official docs before Day 2 code)
+langchain==1.5.0
+langchain-core==1.8.1
+langchain-community==0.4.2
+langchain-huggingface==1.2.3
+langchain-groq==1.2.0
+langchain-text-splitters==1.1.3
+langgraph==1.2.22
+sentence-transformers==6.3.0
+faiss-cpu==1.16.0
+
+# API + UI
+fastapi==0.163.1
+uvicorn[standard]==0.54.0
+pydantic==2.14.3
+streamlit==1.67.0
+requests==2.34.2
+python-dotenv==1.2.4
+
+# pyarrow (pulled in by streamlit, auto-imported by pandas): 26.x _compute DLL is blocked by
+# Smart App Control; 21.0.0 loads.
+pyarrow==21.0.0
+
+# Tests
+pytest==8.4.2
+
+# Uses the OS certificate store (needed behind antivirus TLS inspection)
+truststore==0.10.5
